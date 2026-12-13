@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#0f172a">
+
+    <title>College ERP | Dashboard</title>
+
+    <link rel="stylesheet" href="/css/dashboard.css">
+
+    <script src="/js/api.js" defer></script>
+    <script src="/js/portal.js" defer></script>
+    <script src="/js/dashboard.js" defer></script>
+
+</head>
+
+<body>
+
+<!-- ==============================
+     SIDEBAR
+================================ -->
+
+<aside id="sidebar">
+
+    <div class="brand">
+
+        <span class="logo">
+
+            <svg viewBox="0 0 24 24"
+                 width="26"
+                 height="26"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.7"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+
+                <path d="M2 10l10-5 10 5-10 5-10-5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                <path d="M22 10v6"/>
+
+            </svg>
+
+        </span>
+
+        <div>
+            College ERP
+            <small>Campus Workspace</small>
+        </div>
+
+    </div>
+
+    <!-- Dynamic role-based navigation -->
+
+    <nav id="nav" aria-label="Main navigation">
+    </nav>
+
+    <button id="logout" class="signout">
+
+        <span>&#8618;</span>
+
+        Sign out
+
+    </button>
+
+</aside>
+
+
+<!-- MOBILE SIDEBAR OVERLAY -->
+
+<div id="shade" hidden></div>
+
+
+<!-- ==============================
+     MAIN WORKSPACE
+================================ -->
+
+<main>
+
+    <!-- TOP NAVBAR -->
+
+    <header>
+
+        <button id="menu"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+
+            &#9776;
+
+        </button>
+
+        <div id="crumb">
+            Workspace / Overview
+        </div>
+
+        <div class="header-right">
+
+            <span id="date"></span>
+
+            <button id="refresh"
+                    aria-label="Refresh dashboard"
+                    title="Refresh dashboard">
+
+                &#8635;
+
+            </button>
+
+            <span class="avatar" id="avatar">
+                A
+            </span>
+
+            <div>
+
+                <strong id="identity">
+                    Loading...
+                </strong>
+
+                <small id="role"></small>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- DYNAMIC PAGE CONTENT -->
+
+    <section id="content" aria-live="polite">
+
+        <p class="muted">
+            Loading workspace...
+        </p>
+
+    </section>
+
+</main>
+
+
+<!-- ==============================
+     REUSABLE CRUD MODAL
+================================ -->
+
+<dialog id="modal">
+
+    <form id="editor">
+
+        <div class="modal-head">
+
+            <h2 id="modalTitle">
+                Add Record
+            </h2>
+
+            <button type="button"
+                    id="close"
+                    aria-label="Close modal">
+
+                &times;
+
+            </button>
+
+        </div>
+
+        <!-- Dynamic form fields -->
+
+        <div id="fields"></div>
+
+        <!-- Validation error -->
+
+        <p id="formError" role="alert"></p>
+
+        <div class="modal-foot">
+
+            <button type="button" id="cancel">
+                Cancel
+            </button>
+
+            <button type="submit"
+                    class="primary"
+                    id="save">
+
+                Save Record
+
+            </button>
+
+        </div>
+
+    </form>
+
+</dialog>
+
+
+<!-- ==============================
+     TOAST NOTIFICATION
+================================ -->
+
+<div id="toast"
+     role="status"
+     hidden>
+</div>
+
+</body>
+
+</html></html>

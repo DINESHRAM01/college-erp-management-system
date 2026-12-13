@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#0f172a">
+
+    <title>Sign In | College ERP</title>
+
+    <link rel="stylesheet" href="/css/login.css">
+
+    <script src="/js/api.js" defer></script>
+    <script src="/js/login.js" defer></script>
+</head>
+
+<body>
+
+<main class="login-container">
+
+    <!-- LEFT BRANDING SECTION -->
+
+    <section class="brand-panel">
+
+        <div class="brand-logo">
+
+            <div class="logo-icon">
+
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <path d="M2 10l10-5 10 5-10 5-10-5z"/>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                    <path d="M22 10v6"/>
+
+                </svg>
+
+            </div>
+
+            <div>
+                <h2>College ERP</h2>
+                <span>Academic Management System</span>
+            </div>
+
+        </div>
+
+        <div class="brand-content">
+
+            <div class="platform-tag">
+                <span class="status-dot"></span>
+                SMART CAMPUS PLATFORM
+            </div>
+
+            <h1>
+                One campus.<br>
+                Endless<br>
+                <span>possibilities.</span>
+            </h1>
+
+            <p class="brand-description">
+                A unified platform for smarter academic
+                management, seamless administration and
+                a connected campus experience.
+            </p>
+
+            <div class="feature-list">
+
+                <div class="feature-item">
+                    <span class="check-icon">&#10003;</span>
+                    Centralized academic management
+                </div>
+
+                <div class="feature-item">
+                    <span class="check-icon">&#10003;</span>
+                    Real-time attendance and results
+                </div>
+
+                <div class="feature-item">
+                    <span class="check-icon">&#10003;</span>
+                    Secure role-based access
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="brand-footer">
+            Built for a smarter academic future.
+        </div>
+
+    </section>
+
+    <!-- RIGHT LOGIN SECTION -->
+
+    <section class="login-panel">
+
+        <div class="login-wrapper">
+
+            <div class="login-heading">
+
+                <span class="section-label">
+                    CAMPUS PORTAL
+                </span>
+
+                <h2>Welcome back.</h2>
+
+                <p>
+                    Enter your credentials to access
+                    your campus workspace.
+                </p>
+
+            </div>
+
+            <div id="errorMessage"
+                 class="error-message"
+                 role="alert"
+                 hidden>
+            </div>
+
+            <form id="loginForm">
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email address
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <svg class="input-icon"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.7">
+
+                            <rect x="3" y="5"
+                                  width="18" height="14"
+                                  rx="2"/>
+
+                            <path d="m3 7 9 6 9-6"/>
+
+                        </svg>
+
+                        <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="you@college.edu"
+                                autocomplete="username"
+                                maxlength="150"
+                                required>
+
+                    </div>
+
+                </div>
+
+                <!-- PASSWORD -->
+
+                <div class="form-group">
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <svg class="input-icon"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.7">
+
+                            <rect x="4" y="10"
+                                  width="16" height="11"
+                                  rx="2"/>
+
+                            <path d="M8 10V6a4 4 0 0 1 8 0v4"/>
+
+                        </svg>
+
+                        <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                maxlength="72"
+                                required>
+
+                        <button
+                                type="button"
+                                id="togglePassword"
+                                class="password-toggle"
+                                aria-label="Show password"
+                                aria-pressed="false">
+
+                            Show
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <button type="submit"
+                        id="loginButton"
+                        class="login-button">
+
+                    <span id="buttonText">
+                        Sign in to workspace
+                    </span>
+
+                    <span id="buttonArrow"
+                          aria-hidden="true">
+                        &#8594;
+                    </span>
+
+                    <span id="spinner"
+                          class="spinner"
+                          hidden>
+                    </span>
+
+                </button>
+
+            </form>
+
+            <div class="login-divider">
+                <span>Authorized access only</span>
+            </div>
+
+            <div class="role-list">
+
+                <span>Admin</span>
+                <span>Faculty</span>
+                <span>Student</span>
+
+            </div>
+
+            <div class="help-text">
+                Having trouble signing in?
+                <br>
+                Contact your college administrator.
+            </div>
+
+            <footer class="login-footer">
+                &copy; 2026 College ERP.
+                All rights reserved.
+            </footer>
+
+        </div>
+
+    </section>
+
+</main>
+
+</body>
+
+</html>
